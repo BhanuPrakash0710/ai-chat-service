@@ -1,5 +1,5 @@
 [project]
-name = "my-py-proj"
+name = "ai-chat-service"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
